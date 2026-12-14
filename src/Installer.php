@@ -292,7 +292,7 @@ YAML;
         $apacheDir = $baseDir . '/apache';
         
         $content = "# 1. BASE IMAGE & ARGUMENTS\n";
-        $content .= "FROM php:8.4-apache\n\n";
+        $content .= "FROM php:8.5-apache\n\n";
         $content .= "# 2. SYSTÈME ET DÉPENDANCES\n";
         $content .= "RUN apt-get update \\\n";
         $content .= "    && apt-get install -y --no-install-recommends \\\n";
